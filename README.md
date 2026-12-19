@@ -72,4 +72,4 @@ LICENSE          MIT license for this project
 
 ## License
 
-The app code in this repository is licensed under the MIT License. See [LICENSE](LICENSE). The downloaded model has its own MIT license and attribution; see its [model card](https://huggingface.co/Rucha-Ambaliya/mt5-small-indic-gec).
+The app code in this repository is licensed under the MIT License. See [LICENSE](LICENSE). The downloaded Qwen3 model has separate license terms; review the [model card](https://huggingface.co/mlx-community/Qwen3-4B-Instruct-2507-4bit) before using or redistributing its weights.
