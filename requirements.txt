@@ -1,0 +1,2 @@
+# Requires macOS on Apple Silicon (M1 or newer).
+mlx-lm>=0.26.2,<1
